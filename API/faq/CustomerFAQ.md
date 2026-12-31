@@ -2,6 +2,14 @@
 
 [English](CustomerFAQ.md) | [简体中文](常见问题.md)
 
+## I have USDC, but checkout asks for SOL. What should I do?
+
+Check whether checkout offers USDC on the [network you hold it on](../basic/supported-assets-and-networks.md). If so, select that option before paying.
+
+If you need SOL, prepare it in your own wallet first. For example, Bitpont is an external service for [swapping Solana USDC for SOL](https://www.bitpont.com/swap/usdc/sol/) or [bridging Base USDC to SOL on Solana](https://www.bitpont.com/bridge/base/usdc/solana/sol/). Check the minimum received and fees. Never use the invoice address as the swap or bridge destination.
+
+Once the funds arrive, check the invoice again. If it expired and you haven't paid, request a new one. Send the exact SOL amount shown on the current invoice and keep enough SOL for the network fee. If you already sent a payment, check its status before sending again.
+
 ## Order not confirmed or expired or waiting for blockchain
 
 If you have paid with cryptocurrencies (e.g. USDT/ USDC), you can see the txHash or txID and blockchain explorer URL from your platforms. First, check if the transaction is confirmed on the blockchain. If it's confirmed, please check the amount is correct and the order is paid within the time window.
